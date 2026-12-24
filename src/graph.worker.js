@@ -1,0 +1,1 @@
+import{a as r}from"./c-JLEQQHZL.js";import"./c-XHVGBBPW.js";import"./c-3QRHCFW3.js";onmessage=async({data:s})=>{try{let e=await r(s);postMessage(e,Object.values(e).filter(a=>a.buffer).map(a=>a.buffer))}catch(e){postMessage({err:String(e?.stack||e)})}};
