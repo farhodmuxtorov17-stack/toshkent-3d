@@ -11,7 +11,7 @@ vec3 leafTint(vec3 c,float rnd){
 #define YEL .12
 #endif
 float P=vTn.w,s=vS.y,a=fract(s*17.31),b=fract(s*41.77),e=fract(s*67.1);float p=P>1.?1.:smoothstep(0.,1.,P*2.1-a*1.3+(rnd-.5)*.5*step(.02,P));float l=dot(c,vec3(.25,.65,.1));
-vec3 g=c*vTn.rgb*(.80+.38*b)*vec3(.88+.24*e,1.,.92+.2*a);g*=.90+.2*fract(rnd*5.3);g=mix(g,l*vec3(1.75,1.55,.30),step(.972,fract(rnd*7.7+s))*YEL*step(P,1.)*step(0.,P));return mix(g,vFa.rgb*l*7.*(.75+.5*e)*mix(vec3(1.),vec3(1.1,.72,.7),b*b*.8*step(P,1.)),p);}
+vec3 g=c*vTn.rgb*(.80+.38*b)*vec3(.98+.24*e,1.07,.78+.2*a);g*=.92+.2*fract(rnd*5.3);g=mix(g,l*vec3(1.75,1.55,.30),step(.972,fract(rnd*7.7+s))*YEL*step(P,1.)*step(0.,P));return mix(g,vFa.rgb*l*7.*(.75+.5*e)*mix(vec3(1.),vec3(1.1,.72,.7),b*b*.8*step(P,1.)),p);}
 float gLeaf,gAo,gThin;vec3 gNW;
 vec3 lampGlow(vec3 c){float h=vY*vS.w;return c*vec3(1.,.60,.27)*vS.z*uNight*1.05*exp(-pow((h-6.)/4.2,2.))*(.35+.65*gAo);}
 `,ao=`#include <lights_physical_pars_fragment>
