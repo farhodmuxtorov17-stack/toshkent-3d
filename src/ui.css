@@ -113,3 +113,5 @@ input[type=range]{accent-color:var(--teal)}:focus{outline:none}:focus-visible{ou
 
 .net .hud:not(.touch) .h-br{bottom:calc(66px + var(--sb))}
 .net .touch .h-acts{bottom:calc(68px + var(--sb))}
+
+/* in the air: only what the flight needs */body.osmon .h-bl,body.osmon .h-br,body.osmon .h-btns,body.osmon .h-acts,body.osmon .p-say{display:none!important}body.sinov .sn-b .f{display:none}body.sinov .sn-b .t{font-size:14px}
